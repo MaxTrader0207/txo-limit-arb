@@ -25334,5 +25334,13 @@
 "open": 41212.15,
 "prev_close": 41252.01,
 "source": "Yahoo ^TWII"
+},
+"2026-12-04": {
+"close": 40963.46,
+"high": 42466.63,
+"low": 40937.9,
+"open": 42348.64,
+"prev_close": 42043.09,
+"source": "Yahoo ^TWII"
 }
 }
