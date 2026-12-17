@@ -5,6 +5,10 @@ on:
     paths: ["scanner/**", "tests/**", "requirements.txt"]
   pull_request:
 
+# 只給唯讀權限：這個 workflow 不需要寫入 repo
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
